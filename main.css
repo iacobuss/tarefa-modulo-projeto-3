@@ -1,0 +1,75 @@
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Roboto, sans-serif;
+}
+
+.navbar {
+    background-color: #6f42c1;
+}
+
+#topo-site .nav .nav-link.active {
+    background-color: #fff;
+    color: #6f42c1;
+}
+
+#topo-site .nav .nav-link,
+.logo-loja,
+.logo-loja:hover,
+.nav-catalogo .nav-link.active:hover {
+    color: #fff;
+}
+
+.logo-loja {
+    font-family: Pacifico, cursive;
+}
+
+.titulo-secao {
+    font-family: Pacifico, cursive;
+    color: #3d1f78;
+}
+
+.navbar-toggler {
+    background-color: #ece2fa;
+}
+
+#sobre-loja, #catalogo {
+    background-color: #ece2fa;
+}
+
+.texto-destaque {
+    color: #6f42c1;
+}
+
+.nav-catalogo .nav-link.active,
+.btn-enviar {
+    background-color: #6f42c1;
+    color: #fff;
+}
+
+.nav-catalogo .nav-link:hover {
+    color: #6f42c1;
+}
+
+.lista-redes li {
+    list-style: none;
+    display: inline;
+}
+
+.lista-redes a {
+    text-decoration: none;
+}
+
+
+.carousel-item img {
+    height: 450px;
+    object-fit: cover;
+}
+
+@media (max-width: 767px) {
+    .carousel-item img {
+        height: 280px;
+    }
+}
